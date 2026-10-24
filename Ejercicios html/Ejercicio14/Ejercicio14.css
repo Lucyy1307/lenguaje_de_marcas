@@ -1,0 +1,21 @@
+header 
+    {
+    text-align: center;
+    }
+
+#products
+    {
+    text-align: center;
+    }
+
+
+table 
+    {
+    border-collapse: collapse;
+    }
+
+th, td 
+    {
+    border: 1px solid black;
+    padding: 10px;
+    }

@@ -1,0 +1,98 @@
+/* 
+  //////////////////////////////////////////////////////
+ /// Código realizado por Daniel Moreno Gallardo///////
+//////////////////////////////////////////////////////
+-
+-
+-
+-- Aquí esta el codigo que le dá formato a nuestra página
+-
+-
+En primer lugar aqui tenemos al header
+1- Color de la letra
+2- Alineación del texto
+3- Espaciado del header
+4- Color de fondo del header
+*/
+header 
+{
+ color:lightgray;
+ text-align:center;
+ padding: 25px;
+ background-color:darkblue;
+}
+/*
+Body
+1- Tipo de letra
+2- Color de fondo
+3- Espaciado del body
+4- Alineación del texto
+*/
+body 
+{
+ font-family:'Courier New',monospace;
+ background-color:lightgray;
+ padding: 20px;
+ text-align:center;
+}
+/*
+Sección con la id product
+1- Tipo de letra
+2- Color de fondo
+3- Espaciado de la sección
+4- Alineación del texto
+*/
+#product 
+{
+ font-family:'arial',sans-serif;
+ background-color:rgb(113, 161, 202);
+ padding: 40px;
+ text-align:center;
+}
+/*
+Sección con la id problem-solution
+1- Tipo de letra
+2- Color de fondo
+3- Espaciado de la sección
+4- Alineación del texto
+*/
+#problem-solution 
+{
+ font-family:'georgia',serif;
+ background-color:#ffefb0;
+ padding: 30px;
+ text-align:left;
+}
+/*
+Sección con la id philosofy
+1- Tipo de letra
+2- Color de fondo
+3- Espaciado de la sección
+4- Alineación del texto
+*/
+#philosophy 
+{
+ text-align:right;
+ background-color:#b1f3e7;
+ padding: 30px;
+ font-family:'verdana',sans-serif; 
+}
+/*
+Pié de página
+1- Tipo de letra
+2- Color de fondo
+3- Espaciado de la sección
+4- Alineación del texto
+*/
+footer 
+{
+  font-family:'comic sans',cursive;
+  background-color:gray;
+  padding: 15px;
+  text-align:center;
+}
+/*Esto es un enlace con clase, al usar esto, el enlace se vuelve de color naranja*/
+.orange 
+{
+  color:orange;
+}
