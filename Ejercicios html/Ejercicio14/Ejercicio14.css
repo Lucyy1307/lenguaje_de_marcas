@@ -1,14 +1,56 @@
-header 
+body
     {
-    text-align: center;
+    font-family: 'Trebuchet MS' , sans-serif;
+    background-color: lightgray;
+    text-align : center;
+    padding : 20px;
+    }
+
+header
+    {
+    font-family: 'Helvetica Neue' , Arial;
+    background-color: black;
+    color:white;
+    text-align : center;
+    padding : 25px;
     }
 
 #products
     {
-    text-align: center;
+    font-family: Arial, sans-serif;
+    background-color: beige;
+    color:black;
+    text-align : center;
+    padding : 40px;
     }
 
+#tallas
+    {
+    font-family: 'Georgia', serif;
+    background-color: paleturquoise;
+    color:black;
+    text-align : left;
+    padding : 30px;
+    }
 
+#dudas
+    {
+    font-family: 'Verdana', sans-serif;
+    background-color: palevioletred;
+    color:black;
+    text-align : right;
+    padding : 30px;
+    }
+
+footer
+    {
+    font-family: 'Comic Sans MS', cursive;
+    background-color: goldenrod;
+    color:black;
+    text-align : left;
+    padding : 15px;
+    }
+    
 table 
     {
     border-collapse: collapse;
