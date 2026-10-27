@@ -1,5 +1,8 @@
-public class ejercicio1 {
-    public static void main(String[] args) {
-        System.out.println("Hola mundo");
-    }
+void main() {
+
+    int side = 5;
+
+    System.out.println("El área del cuadrado es = " + side * side);
+
+
 }
