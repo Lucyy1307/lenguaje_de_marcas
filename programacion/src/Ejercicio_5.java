@@ -5,10 +5,13 @@ public class Ejercicio_5 {
 
         Scanner sc = new Scanner (System.in);
 
-        System.out.print("Escribe el numero de millas que desea transferir = ");
-        double millas =  sc.nextDouble();
+        System.out.print("Escribe tu edad = ");
+        int edad =  sc.nextInt();
 
 
-        System.out.println(millas + " millas son " + millas * 1852.00 + " metros");
+        if  (edad >= 18) {
+
+            System.out.print("Eres mayor de edad puedes acceder");
+        }
     }
 }
