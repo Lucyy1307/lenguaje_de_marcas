@@ -1,0 +1,17 @@
+Index: Programacion/src/ejercicio4.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>import java.util.Scanner;\r\n\r\npublic class ejercicio4 {\r\n    public static void main(String[]args) {\r\n        Double price1, price2, discount;\r\n        Scanner sc = new Scanner(System.in);\r\n\r\n        System.out.print(\"Escribeme el precio del articulo = \");\r\n        price1 = sc.nextDouble();\r\n\r\n        System.out.print(\"Escribeme el precio de venta real = \");\r\n        price2 = sc.nextDouble();\r\n\r\n        discount = price2 / price1;\r\n        discount = 1 - discount;\r\n        discount = discount * 100;\r\n        System.out.println(discount);\r\n    }\r\n}\r\n
+===================================================================
+diff --git a/Programacion/src/ejercicio4.java b/Programacion/src/ejercicio4.java
+--- a/Programacion/src/ejercicio4.java	(revision 2f11eaa254098bb335020749eaa677d5331c6a5c)
++++ b/Programacion/src/ejercicio4.java	(date 1793292461334)
+@@ -1,7 +1,7 @@
+ import java.util.Scanner;
+ 
+ public class ejercicio4 {
+-    public static void main(String[]args) {
++    public static void main(String[] args) {
+         Double price1, price2, discount;
+         Scanner sc = new Scanner(System.in);
+ 
