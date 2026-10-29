@@ -10,14 +10,30 @@
     </header>
     <hr>
     <main>
-        <form method = "post" id = "data">
-            <fieldset>
-                <legend>Datos del usuario</legend>
-                <label for = "nombre">Nombre</label>
+        <section id = "formulario" >
+            <form method = "post" id = "data">
+                <fieldset>
+                    <legend>Datos del usuario</legend>
+
+                    <label for = "nombre"><p>Nombre</p></label>
                     <input type = "text" name = "nombre" placeholder = "Kerry Kaberga Lopez">
-                
-            </fieldset>
-        </form>
+
+                    <label for = "email"><p>Correo electrónico</p></label>
+                    <input type = "email" name = "email" placeholder = "cabra@gmail.com">
+
+                    <label for = "telefono"><p>Telefono</p></label>
+                    <input type = "tel" name = "telefono" placeholder = "622 00 45 86">
+
+                    <label for = "fecha"><p>Fecha de nacimiento</p></label>
+                    <input type = "date" name = "fecha">
+
+                </fieldset>
+          </form>
+          
+          <br>
+          <input type = "submit" value = "Enviar a la empresa que vende tus datos">
+          <input type = "reset" value = "Borrar todo">
+        </section>
     </main>
     
 </body>
