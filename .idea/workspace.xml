@@ -1,8 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="98336313-d1e0-4299-a01a-04d5688d05c4" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/Programacion/src/ejercicio4.java" beforeDir="false" afterPath="$PROJECT_DIR$/Programacion/src/ejercicio4.java" afterDir="false" />
+    <list default="true" id="98336313-d1e0-4299-a01a-04d5688d05c4" name="Changes" comment="Java">
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -10,28 +14,92 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "Lucyy1307"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Lucyy1307&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/Lucyy1307/Estudent-Merit.git",
-    "accountId": "9a57c059-61e3-42bf-9bef-a233f9f07a55"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Lucyy1307/Estudent-Merit.git&quot;,
+    &quot;accountId&quot;: &quot;9a57c059-61e3-42bf-9bef-a233f9f07a55&quot;
   }
-}]]></component>
+}</component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "customColor": "",
-  "associatedIndex": 2
-}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000122340245" />
+      <entry key="S2" value="1.01542089214279" />
+      <entry key="S5" value="1.4567827690982522" />
+      <entry key="S10" value="2.946301871870931" />
+      <entry key="S30" value="7.733014036546132" />
+      <entry key="S60" value="10.850665192343758" />
+      <entry key="M2" value="13.090911612832093" />
+      <entry key="M5" value="14.742489139902114" />
+      <entry key="M10" value="15.354286764716285" />
+      <entry key="M15" value="15.565651751714107" />
+      <entry key="M30" value="15.780862671173223" />
+      <entry key="H1" value="15.889935433776708" />
+      <entry key="H2" value="15.94484309757785" />
+      <entry key="H4" value="15.972390313083194" />
+      <entry key="D1" value="15.995394040338264" />
+      <entry key="W1" value="15.99934189926027" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9330329915368074" />
+      <entry key="MS500" value="0.9862327048654621" />
+      <entry key="S2" value="1.0049199591239928" />
+      <entry key="S5" value="1.3883290574716505" />
+      <entry key="S10" value="2.8275321921640932" />
+      <entry key="S30" value="7.616704530467695" />
+      <entry key="S60" value="10.768442275706317" />
+      <entry key="M2" value="13.041105662738671" />
+      <entry key="M5" value="14.719982901924089" />
+      <entry key="M10" value="15.342552636854444" />
+      <entry key="M15" value="15.557718001606311" />
+      <entry key="M30" value="15.776839230763484" />
+      <entry key="H1" value="15.887909368486705" />
+      <entry key="H2" value="15.943826452853012" />
+      <entry key="H4" value="15.971881084453234" />
+      <entry key="D1" value="15.995309042752798" />
+      <entry key="W1" value="15.999329753655125" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 2
+}</component>
   <component name="ProjectId" id="3LNR4sTBHKpg2BhIz9CKv3t3Biv" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -39,6 +107,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.Ejercicio_5.executor": "Run",
     "RunOnceActivity.MCP Project settings loaded": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -49,6 +118,15 @@
     "junie.onboarding.icon.badge.shown": "true",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "C:/Users/danix/IdeaProjects",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/danix/IdeaProjects/programacion/src/Main.java",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
     "to.speed.mode.migration.done": "true"
   }
@@ -59,6 +137,13 @@
     </key>
   </component>
   <component name="RunManager">
+    <configuration name="Ejercicio_5" type="Application" factoryName="Application" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Ejercicio_5" />
+      <module name="programacion" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration default="true" type="JetRunConfigurationType">
       <module name="Estudent-Merit" />
       <method v="2">
@@ -129,5 +214,9 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Java" />
+    <option name="LAST_COMMIT_MESSAGE" value="Java" />
   </component>
 </project>
