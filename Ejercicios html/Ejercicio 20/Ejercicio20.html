@@ -10,9 +10,9 @@
     </header>
     <hr>
     <main>
-        <section id = "formulario 1" >
+        <section class = "formulario 1" >
             <form method = "post" id = "data">
-                <fieldset>
+                <fieldset class = "formulario1">
                     <legend>1. Datos de empresa</legend>
 
                     <label for = "nombre"><p>CIF de la empresa (obligatorio)</p></label>
@@ -30,9 +30,9 @@
                 </fieldset>
           </form>
         </section>
-        <section id = "formulario 2" >
+        <section class = "formulario 2" >
             <form method = "post" id = "data">
-                <fieldset>
+                <fieldset class = "formulario2">
                     <legend>2. Suministros</legend>
 
                     <label for = "dates"><p>¿Cada cuanto te suministran tus empleados? (días)</p></label>
@@ -51,9 +51,9 @@
                 </fieldset>    
             </form>
         </section>
-        <section id = "formulario 3" >
+        <section class = "formulario 3" >
             <form method = "post" id = "data">
-                <fieldset>
+                <fieldset class = "formulario3">
                     <legend>3. Logística, Horarios de Entrega y Almacén</legend>
 
                     <label for = "Date"><p>Fecha de entrega (obligatorio)</p></label>
@@ -62,13 +62,76 @@
                     <label for = "hora_limite"><p>Hora líumite</p></label>
                     <input type = "time" name = "hora_limite" >
 
-                    <label for = "telefono_contacto"><p>Telefono del contacto (obligatorio)</p></label>
-                    <input type = "tel" name = "telefono_contacto" placeholder = "+34 622 00 45 86" required>
+                    <label for = "region_logistica"><p>Región logística</p></label>
+                    <input type = "text" name = "region_logistica" placeholder = "Ej: Madrid, Barcelona..." required>
 
 
                 </fieldset>    
             </form>
         </section>
+        <section class = "formulario 4" >
+            <form method = "post" id = "data">
+                <fieldset class = "formulario4">
+                    <legend>4. Acreditaciones y Certificados Legales</legend>
+                    
+                    <label for = "file"><p>Sube tu certificado de calidad</p></label>
+                    <input type = "file" name = "file" accept = ".pdf, .doc" required>
+
+                    <label for = "acreditacion"><p>¿Tienes acreditación de calidad?</p></label>
+                    <input type = "file" name = "acreditacion" accept = ".jpg, .png" required>
+
+                    <label for = "music"><p>¿Tienes acreditación de calidad?</p></label>
+                    <input type = "file" name = "music" accept = ".mp4, .mp3" required>
+                </fieldset>    
+            </form>
+        </section>
+        <br>
+        <input type ="submit" value = "Mandar formulario a los enanitos trabajadores" form = "data">
+        <input type ="reset" value = "Resetear formulario" form = "data">
+        <hr>
+        
     </main>
+
+    <footer>
+        <p>&copy; 2026 Tu Empresa. Todos los derechos reservados.</p>
+    </footer>
 </body>
 </html>
+
+<style>
+
+    header {
+        background-color: #333;
+        color: #fff;
+        padding: 20px 0;
+        text-align: center;
+    }
+
+    .formulario1{
+        background-color: #fac4ff;
+        color: black;
+        padding: 20px 0;
+        text-align: center;
+    }
+
+    .formulario2{
+        background-color: #c9fcff;
+        color: black;
+        padding: 20px 0;
+        text-align: center;
+    }
+
+    .formulario3{
+        background-color: #8f8fff;
+        color: black;
+        padding: 20px 0;
+        text-align: center;
+    }
+
+    .formulario4{
+        background-color: #ffffcd;
+        color: black;
+        padding: 20px 0;
+        text-align: center;
+    }
+</style>
