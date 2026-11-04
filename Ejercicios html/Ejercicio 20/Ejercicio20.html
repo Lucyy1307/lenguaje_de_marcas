@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Ejercicio20</title>
+</head>
+<body>
+    <header>
+        <h1>Formulario de Alta y Registro de Proveedores</h1>
+        <p><strong>Este es el ejercicio donde tenemos los formularios</strong></p>
+    </header>
+    <hr>
+    <main>
+        <section id = "formulario 1" >
+            <form method = "post" id = "data">
+                <fieldset>
+                    <legend>1. Datos de empresa</legend>
+
+                    <label for = "nombre"><p>CIF de la empresa (obligatorio)</p></label>
+                    <input type = "text" name = "nombre" placeholder = "B12345678" required>
+                    
+                    <label for = "telefono"><p>Telefono de la centralita (obligatorio)</p></label>
+                    <input type = "tel" name = "telefono" placeholder = "+34 622 00 45 86" required>
+
+                    <label for = "email"><p>Correo electrónico de la empresa </p></label>
+                    <input type = "email" name = "email" placeholder = "info@mamasitas.com">
+                   
+                    <label for = "url"><p>URL de la empresa </p></label>
+                    <input type = "url" name = "url" placeholder = "https://www.mamasitas.com">
+
+                </fieldset>
+          </form>
+        </section>
+        <section id = "formulario 2" >
+            <form method = "post" id = "data">
+                <fieldset>
+                    <legend>2. Suministros</legend>
+
+                    <label for = "dates"><p>¿Cada cuanto te suministran tus empleados? (días)</p></label>
+                    <input type = "number" name = "dates" min = "0" max = "30" step = "5" >
+
+                    <label for = "aument"><p>Aumento de precio segun el volumen de plastios? (€)</p></label>
+                    <input type = "float" name = "aument">
+                </fieldset>    
+    </main>
+</body>
+</html>
