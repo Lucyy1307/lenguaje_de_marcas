@@ -39,8 +39,36 @@
                     <input type = "number" name = "dates" min = "0" max = "30" step = "5" >
 
                     <label for = "aument"><p>Aumento de precio segun el volumen de plastios? (€)</p></label>
-                    <input type = "float" name = "aument">
+                    <input type = "float" name = "aument" placeholder = "0.67">
+
+                    <label for = "bill"><p>Millones de euros de Bill gates?(€) 0 - 10000000000000 MILLONES</p></label>
+                    <input type = "range" name = "bill" min = "0" max = "10000000000000" step = "1000000000000" >
+
+                    <label for = "color"><p>Color de la empresa</p></label>
+                    <input type = "color" name = "color" value = "#40006b">
+
+                    
                 </fieldset>    
+            </form>
+        </section>
+        <section id = "formulario 3" >
+            <form method = "post" id = "data">
+                <fieldset>
+                    <legend>3. Logística, Horarios de Entrega y Almacén</legend>
+
+                    <label for = "Date"><p>Fecha de entrega (obligatorio)</p></label>
+                    <input type = "date" name = "Date" placeholder = "2007-09-13">
+
+                    <label for = "cargo"><p>Cargo del contacto (obligatorio)</p></label>
+                    <input type = "text" name = "cargo" placeholder = "Gerente de Ventas" required>
+
+                    <label for = "telefono_contacto"><p>Telefono del contacto (obligatorio)</p></label>
+                    <input type = "tel" name = "telefono_contacto" placeholder = "+34 622 00 45 86" required>
+
+
+                </fieldset>    
+            </form>
+        </section>
     </main>
 </body>
 </html>
