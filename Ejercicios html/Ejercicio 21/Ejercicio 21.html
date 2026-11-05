@@ -13,7 +13,7 @@
     <main>
         <section id = "requisito">
             <h2>Requisitos</h2>
-            <p><em>¿Que necesitas para comenzar?</em></p>
+            <p class = "special"><em>¿Que necesitas para comenzar?</em></p>
             <h3>Herramientas</h3>
             <ul>
                 <li>Navegador Muy rapido</li>
@@ -24,7 +24,7 @@
         <br>
         <section id = "metodología">
             <h2>Metodología</h2>
-            <p><em>¿Como creo una página web?</em></p>
+            <p class = "special"><em>¿Como creo una página web?</em></p>
             <h3>Pasos</h3>
             <ol>
                 <li>Agarrar tu teclado con la mano y colocarlo sobre la mesa</li>
@@ -35,7 +35,7 @@
         <br>
         <section id = "glosario">
             <h2>Conceptos teóricos</h2>
-            <p><em>¿Que vocabulario debo conocer?</em></p>
+            <p class = "special"><em>¿Que vocabulario debo conocer?</em></p>
             <h3>Glosario : </h3>
             <dt><strong>Chat Gpt</strong></dt>
             <dd>Inteligencia artificial destinada a aprobarte el curso</dd>
@@ -45,7 +45,7 @@
         <br>
         <article id = "tabla">
             <h2>Horarios del curso</h2>
-            <table>
+            <table border = yes>
                 <thead>
                     <tr>
                         <th>Hora</th>
@@ -75,7 +75,49 @@
     </main>
     <hr>
     <footer>
-        <p>&copy hola</p>
+        <p>&copy Hecho por la RCDG (Real Comunidad De Gnomos)</p>
     </footer>
 </body>
 </html>
+
+<style>
+    html{
+        background-color: rgb(77, 77, 77);
+    }
+    table {
+        margin: auto;
+        border-color: black;
+        border-collapse: collapse;
+        text-align : center;
+    }
+
+    td{
+        height: 3cm;
+        width : 5cm;
+    }
+    
+    main{
+        background-color: rgb(255, 220, 174);
+    }
+
+    header{
+        background-color: aliceblue;
+        text-align : center;
+    }
+
+    footer{
+        color :aliceblue;
+    }
+
+    h2{
+        text-align : center;
+    }
+
+    em{
+        color:rgb(126, 68, 1);
+    }
+
+    .special{
+        text-align : center;
+    }
+</style>
