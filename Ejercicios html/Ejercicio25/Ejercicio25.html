@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <title>Plantilla de Evaluación HTML5 y CSS3</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <header id="inicio">
+    <nav aria-label="Navegación principal">
+      <a href="#introduccion">Introducción</a>
+      <a href="#glosario">Glosario</a>
+      <a href="#calificaciones">Calificaciones</a>
+      <a href="#registro">Registro</a>
+    </nav>
+
+    <h1>Plantilla de Evaluación HTML5 y CSS3</h1>
+  </header>
+
+  <main>
+    <section id="introduccion">
+      <h2>1. Estructura y Metodología</h2>
+      <article>
+        <h3>Instrucciones del Curso</h3>
+        <p>A continuación se detallan los contenidos evaluables e instrucciones generales:</p>
+
+        <h3>Requisitos generales (Lista no ordenada - ul):</h3>
+        <ul>
+          <li>Uso correcto de etiquetas semánticas HTML5.</li>
+          <li>Aplicación de hojas de estilo CSS externas o internas.</li>
+          <li>Validación adecuada de los campos de formulario.</li>
+        </ul>
+
+        <h3>Pasos para la entrega (Lista ordenada - ol):</h3>
+        <ol>
+          <li>Descargar la plantilla de evaluación.</li>
+          <li>Completar los ejercicios de tablas y formularios.</li>
+          <li>Validar el código en el servicio del W3C.</li>
+          <li>Subir el archivo al aula virtual.</li>
+        </ol>
+      </article>
+    </section>
+
+    <section id="glosario">
+      <h2>2. Glosario Técnico</h2>
+      <p>Conceptos clave para la evaluación teórica:</p>
+
+      <dl>
+        <dt>HTML5</dt>
+        <dd>Lenguaje de marcado estándar para la estructuración y presentación de contenido en la web.</dd>
+
+        <dt>CSS3</dt>
+        <dd>Lenguaje de diseño gráfico para definir y estructurar la presentación de un documento estructurado en HTML.</dd>
+
+        <dt>Etiqueta Semántica</dt>
+        <dd>Elemento HTML que aporta significado claro tanto al desarrollador como al navegador sobre su contenido (ej. nav, section, article).</dd>
+      </dl>
+    </section>
+
+    <section id="calificaciones">
+      <h2>3. Listado Completo de Alumnos</h2>
+      <h3>Registro Académico y Seguimiento de Calificaciones</h3>
+
+      <table>
+        <caption>Calificaciones del alumnado</caption>
+        <thead>
+          <tr>
+            <th scope="col">ID</th>
+            <th scope="col">Alumno</th>
+            <th scope="col">DNI</th>
+            <th scope="col">E-mail</th>
+            <th scope="col">Teoría</th>
+            <th scope="col">Práctica</th>
+            <th scope="col">Asistencia</th>
+            <th scope="col">Estado</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>001</td>
+            <td>Juan Pérez</td>
+            <td>12345678A</td>
+            <td>juan@email.com</td>
+            <td>8.5</td>
+            <td>9.0</td>
+            <td>95%</td>
+            <td>Aprobado</td>
+          </tr>
+          <tr>
+            <td>002</td>
+            <td>María López</td>
+            <td>87654321B</td>
+            <td>maria@email.com</td>
+            <td>10.0</td>
+            <td>9.5</td>
+            <td>100%</td>
+            <td>Sobresaliente</td>
+          </tr>
+          <tr>
+            <td>003</td>
+            <td>Carlos Ruiz</td>
+            <td>11223344C</td>
+            <td>carlos@email.com</td>
+            <td>4.5</td>
+            <td>5.0</td>
+            <td>80%</td>
+            <td>Suspenso</td>
+          </tr>
+          <tr>
+            <td>004</td>
+            <td>Ana Gómez</td>
+            <td>55667788D</td>
+            <td>ana@email.com</td>
+            <td>7.0</td>
+            <td>8.0</td>
+            <td>90%</td>
+            <td>Aprobado</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="registro">
+      <h2>4. Formulario Completo de Usuario</h2>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>1. Información de Contacto y Acceso</legend>
+
+          <label for="busqueda">Búsqueda rápida de usuario:</label>
+          <input type="search" id="busqueda" name="busqueda" placeholder="Buscar perfil...">
+
+          <label for="correo">Correo corporativo (Email):</label>
+          <input type="email" id="correo" name="correo" placeholder="usuario@empresa.com" required>
+
+          <label for="web">Página Web personal (URL):</label>
+          <input type="url" id="web" name="web" placeholder="https://www.misitio.com">
+
+          <label for="telefono">Teléfono de contacto (Tel):</label>
+          <input type="tel" id="telefono" name="telefono" placeholder="600123456" pattern="[0-9]{9}">
+
+          <label for="dni">DNI (pattern):</label>
+          <input type="text" id="dni" name="dni" placeholder="12345678X"
+                 pattern="[0-9]{8}[A-Za-z]" title="Introduce 8 números y una letra"
+                 required>
+        </fieldset>
+
+        <fieldset>
+          <legend>2. Configuración de Parámetros y Preferencias</legend>
+
+          <label for="entero">Número entero (Min 2, Max 10, Step 2):</label>
+          <input type="number" id="entero" name="entero" min="2" max="10" step="2">
+
+          <label for="decimal">Número decimal (Step any):</label>
+          <input type="number" id="decimal" name="decimal" step="any" placeholder="Ej: 3.1416">
+
+          <label for="satisfaccion">Nivel de satisfacción (Range min 0, max 100, step 10):</label>
+          <input type="range" id="satisfaccion" name="satisfaccion" min="0" max="100" step="10" value="50">
+
+          <label for="ciudad">Ciudad de Origen (Datalist de sugerencias):</label>
+          <input type="text" id="ciudad" name="ciudad" list="ciudades" placeholder="Seleccione o escriba una ciudad">
+          <datalist id="ciudades">
+            <option value="Jerez de la Frontera">
+            <option value="Cádiz">
+            <option value="Sevilla">
+            <option value="Málaga">
+            <option value="Córdoba">
+          </datalist>
+
+          <label for="color">Color corporativo preferido:</label>
+          <input type="color" id="color" name="color" value="#24527a">
+        </fieldset>
+
+        <fieldset>
+          <legend>3. Disponibilidad Horaria</legend>
+
+          <label for="fecha">Fecha de cita (Date):</label>
+          <input type="date" id="fecha" name="fecha">
+
+          <label for="hora">Hora preferida (Time):</label>
+          <input type="time" id="hora" name="hora" value="15:00">
+        </fieldset>
+
+        <button type="submit">Enviar Formulario</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Material Docente de Lenguaje de Marcas. Ejercicio de Estructura, Listas y Tablas.</p>
+  </footer>
+
+</body>
+</html>
+
+<style>
+
+/* Estilos básicos */
+body {
+    font-family: Arial, sans-serif;
+    color: #202c38;
+    margin: 20px;
+}
+
+header, footer {
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: #202c38;
+    margin: 10px;
+    text-decoration: none;
+}
+
+section {
+    margin: 30px 0;
+}
+
+dt {
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+dd {
+    margin-bottom: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #cccccc;
+}
+
+th {
+    background-color: #eeeeee;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+input {
+    margin-top: 5px;
+    padding: 6px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+</style>
