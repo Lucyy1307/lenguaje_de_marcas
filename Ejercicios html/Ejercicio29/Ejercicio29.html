@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Ejercicio29</title>
+</head>
+<body>
+    <header>
+        <h1>CloudHost ES</h1>
+        <div>
+            <button type = "submit">Planes</button>
+            <button type = "submit">Novedades</button>
+            <button type = "submit">Contacto</button>
+        </div>
+        
+    </header>
+
+    <main>
+        <div class= "father">
+            <div class="son" id = "d_1">
+                <h2>Plan básico</h2>
+                <fieldset>
+                    <h2>9€ / mes</h2>
+                </fieldset>
+                <ul>
+                    <li>1 sitio web</li>
+                    <li>10 GB de almacenamiento</li>
+                    <li>Soporte por correo</li>
+                </ul>
+            </div>
+            
+        </div>
+    </main>
+    
+</body>
+</html>
+
+<style>
+    .father{
+        display: flex;
+        flex-direction: row;
+        border : 2px, solid;
+        border-radius: 30px;
+        padding:20px;
+        background-color: bisque;
+    }
+
+    .son{
+        background-color: azure;
+        border: 2px, solid;
+        border-radius: 30px;
+        padding: 20px;
+    }
+
+    body{
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        gap: 15px;
+        background-color: cornsilk;
+    }
+
+    header{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        border: 2px, solid;
+        border-radius: 30px;
+        padding: 20px;
+    }
+
+</style>
