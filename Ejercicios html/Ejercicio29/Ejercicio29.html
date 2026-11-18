@@ -27,7 +27,33 @@
                     <li>Soporte por correo</li>
                 </ul>
             </div>
+
+            <div class="son" id = "d_2">
+                <h2>Plan Pro (Recomendado)</h2>
+                <fieldset>
+                    <h2>19€ / mes</h2>
+                </fieldset>
+                <ul>
+                    <li>sitios web ilimitados</li>
+                    <li>100 GB de almacenamiento SSD</li>
+                    <li>Dominio gratis durante 1 año</li>
+                    <li>Copias de seguridad diarias</li>
+                    <li>Soporte prioritario 24/7</li>
+                </ul>
+            </div>
             
+            <div class="son" id = "d_3">
+                <h2>Plan Empresa</h2>
+                <fieldset>
+                    <h2>49€ / mes</h2>
+                </fieldset>
+                <ul>
+                    <li>Servidor dedicado</li>
+                    <li>500 GB de almacenamiento</li>
+                    <li>Ip fija exclusiva</li>
+                </ul>
+            </div>
+
         </div>
     </main>
     
@@ -42,6 +68,9 @@
         border-radius: 30px;
         padding:20px;
         background-color: bisque;
+        justify-content: space-evenly;
+        align-items: center;
+        gap:15px;
     }
 
     .son{
@@ -49,6 +78,15 @@
         border: 2px, solid;
         border-radius: 30px;
         padding: 20px;
+    }
+
+    #d_1,#d_3{
+        flex-grow:1;
+        height: 250px;
+    }
+
+    #d_2{
+        flex-grow:2;
     }
 
     body{
