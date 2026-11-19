@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <title>Ejercicio29</title>
 </head>
@@ -7,16 +7,16 @@
     <header>
         <h1>CloudHost ES</h1>
         <div>
-            <button type = "submit"><a>Planes</a></button>
-            <button type = "submit"><a>Novedades</a></button>
-            <button type = "submit"><a>Contacto</a></button>
+            <button type = "submit"><a href="#fila-planes">Planes</a></button>
+            <button type = "submit"><a href="#fila-inferior">Novedades</a></button>
+            <button type = "submit"><a href="https://piessudados.com">Contacto</a></button>
         </div>
         
     </header>
 
-    <main>
+    <main class = "main"> 
         <section class = "father" id="fila-planes" >
-            <div class="son" id = "d_1">
+            <article class="son" id = "d_1">
                 <h2>Plan básico</h2>
                 <fieldset>
                     <h2>9€ / mes</h2>
@@ -27,9 +27,9 @@
                     <li>Soporte por correo</li>
                 </ul>
                 <button type = "submit" class = "alone_center">Comprar</button>
-            </div>
+            </article>
 
-            <div class="son" id = "d_2">
+            <article class="son" id = "d_2">
                 <h2>Plan Pro (Recomendado)</h2>
                 <fieldset>
                     <h2>19€ / mes</h2>
@@ -42,9 +42,9 @@
                     <li>Soporte prioritario 24/7</li>
                 </ul>
                 <button type = "submit" class = "alone_center">Comprar</button>
-            </div>
+            </article>
             
-            <div class="son" id = "d_3">
+            <article class="son" id = "d_3">
                 <h2>Plan Empresa</h2>
                 <fieldset>
                     <h2>49€ / mes</h2>
@@ -55,11 +55,41 @@
                     <li>Ip fija exclusiva</li>
                 </ul>
                 <button type = "submit" class = "alone_center">Comprar</button>
-            </div>
+            </article>
         </section>
 
+        <section class = "father" id="fila-inferior" >
+            <article class="son" id = "d_4">
+                <div>
+                    <h3>Novedades</h3> 
+                    <p>Los servidores de Madrid ya no conectaran personas de Portugal</p>
+                </div>
+                <div>
+                    <h3>¿ANTONIO LOBATO?</h3>
+                    <p>Si quiero vender mi coche</p>
+                </div>
+            </article>
+
+            <article class="son" id = "d_5">
+               <div>
+                    <h3>Garantía</h3> 
+                    <p>Durante los primeros 30 dias</p>
+                </div>
+                <div>
+                    <h3>¿Hay permanencia?</h3>
+                    <p>Si.</p>
+                </div>
+
+                <div>
+                    <h3>¿Puedo cambiar de plan?</h3>
+                    <p>Si, en cualquier momento solo tendras que pagar un recargo especial de 900 dolares</p>
+                </div>
+            </article>
+        </section>
     </main>
-    
+    <footer>
+        &copy;CloudHost Empresaries 19/11/2026
+    </footer>
 </body>
 </html>
 
@@ -91,6 +121,26 @@
         justify-self: center;
     }
 
+    #fila-planes{
+        height: 380px;
+    }
+
+    #fila-inferior{
+        height: 360px;
+        align-items: center;
+        justify-content: space-between;
+        article{
+            display:flex;
+            flex-direction: column;
+            justify-content: space-between;
+            div{
+                background-color: bisque;
+                border-radius: 30px;
+                padding:5px;
+            }
+        }
+    }
+
     #d_1,#d_3{
         flex-grow:1;
         height: 250px;
@@ -100,6 +150,14 @@
         flex-grow:2;
         background-color: rgb(114, 40, 11);
         color:white;
+        fieldset{
+            border-color:white;
+        }
+    }
+
+    #d_4,#d_5{
+        flex-grow: 1;
+        height: 340px;
     }
 
     body{
@@ -107,8 +165,14 @@
         display: flex;
         flex-direction: column;
         justify-content: space-around;
-        gap: 15px;
+        gap: 30px;
         background-color: cornsilk;
+    }
+
+    main{
+        display: flex;
+        gap: 20px;
+        flex-direction: column;
     }
 
     header{
@@ -133,6 +197,17 @@
         background-color: chocolate;
         border-color: black;
         border-radius: 30px;
+    }
+
+    footer{
+        color:white;
+        padding:30px;
+        background-color: rgb(114, 40, 11);
+        border-radius: 20px;
+    }
+
+    a{
+        color:rgb(255, 198, 151);
     }
 
 </style>
