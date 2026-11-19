@@ -7,15 +7,15 @@
     <header>
         <h1>CloudHost ES</h1>
         <div>
-            <button type = "submit">Planes</button>
-            <button type = "submit">Novedades</button>
-            <button type = "submit">Contacto</button>
+            <button type = "submit"><a>Planes</a></button>
+            <button type = "submit"><a>Novedades</a></button>
+            <button type = "submit"><a>Contacto</a></button>
         </div>
         
     </header>
 
     <main>
-        <div class= "father">
+        <section class = "father" id="fila-planes" >
             <div class="son" id = "d_1">
                 <h2>Plan básico</h2>
                 <fieldset>
@@ -26,6 +26,7 @@
                     <li>10 GB de almacenamiento</li>
                     <li>Soporte por correo</li>
                 </ul>
+                <button type = "submit" class = "alone_center">Comprar</button>
             </div>
 
             <div class="son" id = "d_2">
@@ -40,6 +41,7 @@
                     <li>Copias de seguridad diarias</li>
                     <li>Soporte prioritario 24/7</li>
                 </ul>
+                <button type = "submit" class = "alone_center">Comprar</button>
             </div>
             
             <div class="son" id = "d_3">
@@ -52,9 +54,10 @@
                     <li>500 GB de almacenamiento</li>
                     <li>Ip fija exclusiva</li>
                 </ul>
+                <button type = "submit" class = "alone_center">Comprar</button>
             </div>
+        </section>
 
-        </div>
     </main>
     
 </body>
@@ -71,13 +74,21 @@
         justify-content: space-evenly;
         align-items: center;
         gap:15px;
+        border-color:black;
     }
 
     .son{
-        background-color: azure;
+        background-color: rgb(255, 179, 107);
         border: 2px, solid;
         border-radius: 30px;
         padding: 20px;
+        border-color:black;
+        text-align: left;
+    }
+
+    .alone_center{
+        display:flex;
+        justify-self: center;
     }
 
     #d_1,#d_3{
@@ -87,6 +98,8 @@
 
     #d_2{
         flex-grow:2;
+        background-color: rgb(114, 40, 11);
+        color:white;
     }
 
     body{
@@ -106,6 +119,20 @@
         border: 2px, solid;
         border-radius: 30px;
         padding: 20px;
+        background-color: rgb(114, 40, 11);
+        color:white;
+        border-color: black;
+    }
+
+    fieldset{
+        border-color: black;
+        border-radius: 30px;
+    }
+
+    button{
+        background-color: chocolate;
+        border-color: black;
+        border-radius: 30px;
     }
 
 </style>
