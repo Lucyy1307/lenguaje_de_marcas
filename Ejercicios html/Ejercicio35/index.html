@@ -1,164 +1,282 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ejercicio35</title>
-</head>
-<body>
-    <header>
-        <span class = "kicker">PROGRAMACIÓN CULTURAL · JEREZ</span>
-        <h1>Actividades culturales molonas en Jerez de la Frontera</h1>
-        <p>Espacio abierto de creacion, lectura y aprendizaje</p>
-        <nav>
-            <ul>
-                <li><a href="#bonos">Bonos</a></li>
-                <li><a href="">Guía</a></li>
-                <li><a href="#programacion">Programación</a></li>
-                <li><a href="">Contacto</a></li>
-            </ul>
-        </nav>
-    </header>
-    <main>
-        <section id = "bonos" class ="father">
-            <h2>Selecciona tu plan</h2>
-            <span>
-                <p class = "hola">Sin permanencia · Acceso inmediato</p>
-            </span>
-            <div id = "tarjeta_container">
-                <article id = "tarjeta_1"  class ="tarjeta">
-                    <div class ="tarjeta_header">
-                        <h3>📚 · Pase Lector</h3>
-                        <p>Precio · 12€</p>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Ejercicio35</title>
+    </head>
+    <body>
+        <header>
+            <span class = "kicker">PROGRAMACIÓN CULTURAL · JEREZ</span>
+            <h1>Actividades culturales molonas en Jerez de la Frontera</h1>
+            <p>Espacio abierto de creacion, lectura y aprendizaje</p>
+            <nav>
+                <ul>
+                    <li><a href="#bonos">Bonos</a></li>
+                    <li><a href="#guia">Guía</a></li>
+                    <li><a href="#programacion">Programación</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <section id = "bonos" class ="father">
+                <h2>Selecciona tu plan</h2>
+                <span>
+                    <p class = "hola">Sin permanencia · Acceso inmediato</p>
+                </span>
+                <div id = "tarjeta_container">
+                    <article id = "tarjeta_1"  class ="tarjeta">
+                        <div class ="tarjeta_header">
+                            <h3>📚 · Pase Lector</h3>
+                            <p>Precio · 12€</p>
+                        </div>
+                        <ul>
+                            <li>Préstamo ilimitado en biblioteca</li>
+                            <li>Acceso a salas de estudio</li>
+                            <li>Boletín mensual de reseñas</li>
+                        </ul>
+                        <button type="button" class = "solicitar">Solicitar</button>
+                    </article>
+                    <article id = "tarjeta_2" class ="tarjeta">
+                        <div class ="tarjeta_header">
+                            <h3>🎨 · Pase Creador</h3>  
+                            <p>Precio · 24€</p>
+                        </div>  
+                        <ul>
+                            <li>Todo lo incluido en Pase Lector</li>
+                            <li>2 talleres prácticos al mes</li>
+                            <li>Uso libre del laboratorio creativo</li>
+                            <li>Descuento del 20% en ciclos especiales</li>
+                            <li>Invitación doble a estrenos</li>
+                        </ul>                    
+                        <button type="button" class = "solicitar">Unirme al Pase Creador</button>
+                    </article>
+                    <article id = "tarjeta_3" class ="tarjeta">
+                        <div class ="tarjeta_header">
+                            <h3>🏛️ · Pase Mecenas</h3>
+                            <p>Precio · 45€</p>
+                        </div>
+                        <ul>
+                            <li>Acceso total a todos los talleres</li>
+                            <li>Butaca reservada en auditorio</li>
+                            <li>Mención en la memoria anual</li>
+                        </ul>    
+                        <button type="button" class = "solicitar">Apoyar el proyecto</button>
+                    </article>
+                </div>
+            </section>
+
+            <section id ="programacion" class ="father">
+                <div id ="cabecera" >
+                    <h2>Calendario de Talleres</h2>
+                    <p id = "lila">Trimestre de Invierno 2026</p>
+                </div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Taller</th>
+                            <th>Modalidad</th>
+                            <th>Sala</th>
+                            <th>Plazas</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Encuadernación Artesanal</td>
+                            <td>Presencial</td>
+                            <td>Lunes 17:30 – 19:30 | Taller A </td>
+                            <td>12</td>
+                        </tr>
+                        <tr>
+                            <td>Fotografía Analógica</td>
+                            <td>Presencial</td>
+                            <td> Martes 18:00 – 20:00 | Laboratorio 2</td>
+                            <td>10</td>
+                        </tr>
+                        <tr>
+                            <td>Escritura Creativa</td>
+                            <td>Semipresencial</td>
+                            <td> Miércoles 17:00 – 19:00 | Sala Nube</td>
+                            <td>16</td>
+                        </tr>
+                        <tr>
+                            <td>Ilustración Digital</td>
+                            <td>Presencial</td>
+                            <td> Jueves 18:30 – 20:30 | Aula Mac </td>
+                            <td>14</td>
+                        </tr>
+                        <tr>
+                            <td>Club de Cine Europeo</td>
+                            <td>Presencial</td>
+                            <td>Viernes 19:00 – 21:30 | Auditorio </td>
+                            <td>40</td>
+                        </tr>
+                    </tbody>
+
+                    <tfoot>
+                        <tr>
+                            <td colspan="3">Total de plazas ofertadas en el trimestre</td>
+                            <td colspan="1">92</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </section>
+
+            <section id = "guia" class ="father">
+                <div id = "pasos">
+                    <h2>Pasos para formalizar tu inscripción</h2>
+                    <ol id = "Lista pasos">
+                        <li>Consulta el calendario y comprueba las plazas libres</li>
+                        <li>Elige el bono mensual que mejor se adapte a tu ritmo</li>
+                        <li>Acude a recepción o envía tu solicitud 48 horas antes</li>
+                        <li>Recoge tu carné digital y accede al aula el primer día.</li>
+                    </ol>
+                    <div>
+                        <p>💡Las bajas o cambios de turno se gestionan sin coste hasta el día 25 de cada mes.</p>
                     </div>
-                    <ul>
-                        <li>Préstamo ilimitado en biblioteca</li>
-                        <li>Acceso a salas de estudio</li>
-                        <li>Boletín mensual de reseñas</li>
-                    </ul>
-                    <button type="button" class = "solicitar">Solicitar</button>
-                </article>
-                <article id = "tarjeta_2" class ="tarjeta">
-                    <div class ="tarjeta_header">
-                        <h3>🎨 · Pase Creador</h3>  
-                        <p>Precio · 24€</p>
-                    </div>  
-                    <ul>
-                        <li>Todo lo incluido en Pase Lector</li>
-                        <li>2 talleres prácticos al mes</li>
-                        <li>Uso libre del laboratorio creativo</li>
-                        <li>Descuento del 20% en ciclos especiales</li>
-                        <li>Invitación doble a estrenos</li>
-                    </ul>                    
-                    <button type="button" class = "solicitar">Unirme al Pase Creador</button>
-                </article>
-                <article id = "tarjeta_3" class ="tarjeta">
-                    <div class ="tarjeta_header">
-                        <h3>🏛️ · Pase Mecenas</h3>
-                        <p>Precio · 45€</p>
-                    </div>
-                    <ul>
-                        <li>Acceso total a todos los talleres</li>
-                        <li>Butaca reservada en auditorio</li>
-                        <li>Mención en la memoria anual</li>
-                    </ul>    
-                    <button type="button" class = "solicitar">Apoyar el proyecto</button>
-                </article>
-            </div>
-        </section>
-        <section id = "programacion" class ="father">
-            <div id ="cabecera" >
-                <h2>Calendario de Talleres</h2>
-                <p id = "lila">Trimestre de Invierno 2026</p>
-            </div>
-            <table>
-                <thead>
-                    <th>
-                        <td>Taller</td>
-                        <td>Modalidad</td>
-                        <td>Sala</td>
-                        <td>Plazas</td>
-                    </th>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td></td>
-                    </tr>
-                    <tr>
+                </div>
+                <div id="glosario">
+                    <dl>
+                        <h2>Glosario de términos importantes</h2>
+                        <dt>Sala Nube
+                            <dd>spacio silencioso equipado con proyectores y conexión híbrida para sesiones semipresenciales.</dd>
+                        </dt>
+                        <dt>Laboratorio 2
+                            <dd>Zona técnica con cuarto oscuro y mesas de corte; incluye material básico en la cuota</dd>
+                        </dt>
+                        <dt>Política de puntualidad
+                            <dd>"Las plazas reservadas se liberan 10 minutos después del inicio de cada sesión</dd>
+                        </dt>
+                    </dl>
+                
+                </div>
+            </section>
+        </main>
+        <footer id ="contacto">
+            <p>📍 C/ Alameda 14, Jerez de la Frontera</p>
+            <p>✉️ info@ateneosur.es</p>
+            <p>Lunes a Viernes · 10:00 a 21:00</p>
 
-                    </tr>
-                </tbody>
-            </table>
-
-        </section>
-        <section id = "guia" class ="father">
-
-        </section>
-    </main>
+        </footer>
+    </body>
     <footer>
-
+        
     </footer>
-</body>
 </html>
 
 <style>
-    body{
-        background-color: #f8f2e3;
-        color: #263238;
-    }
+        body{
+            background-color: #f8f2e3;
+            color: #263238;
+        }
 
-    main{
-        display: flex;
-        flex-direction: column;
-        gap:20px;
-    }
-
-    td{
-        border : black solid 0.2px;
-    }
-
+        main{
+            display: flex;
+            flex-direction: column;
+            gap:20px;
+        }
     
+        table{
+            border-collapse: collapse;
+            text-align: center;
+            table-layout: fixed;
+        }
 
-    .father{
-        display:flex;
-        flex-direction: column;
-        border: solid black;
-        border-radius: 10px;
-        padding: 30px;
-    }
+        td,th{
+            border : black solid 0.2px;
+        }
 
-    .tarjeta_header{
-        display:flex;
-        flex-direction: row ;
-        gap : 50px;
-    }
+        th{
+            color :rgb(255, 255, 255);
+            background-color: rgb(255, 172, 47);
+        }
 
-    .tarjeta{
-        background-color:bisque;
-        border-radius: 10px;
-        padding:10px;
-        width:300px;
-    }
+        tfoot{
+            color :rgb(0, 0, 0);
+            background-color: rgb(255, 222, 130);
+        }
 
-    .solicitar:hover{
-        transform:scale(1.5);
-        transition: transform, 0.2s;
-    }
-    .solicitar{
-        border-radius: 10px;
-        background-color: #f8f2e3;
-        color: #263238;
-    }
-   
-    .hola{
-        justify-self: end;
-    }
+        dt{
+            font-weight: bold;
+        }
 
-    #tarjeta_container{
-        display:flex;
-        flex-direction: row;
-        justify-content: space-around;
-    }
+        nav{
+            ul{
+            display: flex;
+            flex-direction: row;
+            list-style: none; 
+            gap: 10px;
+            }
+            
+            a{
+                border-radius: 999px; 
+                padding: 9px 18px; 
+                text-decoration: none;
+                font-weight: bold;
+                background-color: rgb(236, 202, 255);
+            }
+        }
 
+        .father{
+            display:flex;
+            flex-direction: column;
+            border: solid black;
+            border-radius: 10px;
+            padding: 30px;
+        }
+
+        .tarjeta_header{
+            display:flex;
+            flex-direction: row ;
+            gap : 50px;
+        }
+
+        .tarjeta{
+            background-color:bisque;
+            border-radius: 10px;
+            padding:10px;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .solicitar:hover{
+            transform:scale(1.5);
+            transition: transform, 0.2s;
+        }
+
+        .solicitar{
+            border-radius: 10px;
+            background-color: #f8f2e3;
+            color: #263238;
+        }
     
-</style>
+        .hola{
+            justify-self: end;
+        }
+
+        .programacion{
+            display: flex; 
+            flex-direction: row; 
+            align-items: stretch;
+            gap: 24px;
+        }
+
+        #tarjeta_container{
+            display:flex;
+            flex-direction: row;
+            justify-content: space-around;
+            flex: 1 1 0;
+            gap:10px;
+        }
+
+        #tarjeta_2{
+            flex: 2 1 0;
+        }
+
+        #guia{
+            flex-direction: row;
+            justify-content: space-around;
+        }
+</style>    
