@@ -19,4 +19,8 @@ header{
     display: flex;
     flex-direction: column;
 }
-teta
+
+#PairOne{
+    display: flex;
+    flex-direction: row;
+}
