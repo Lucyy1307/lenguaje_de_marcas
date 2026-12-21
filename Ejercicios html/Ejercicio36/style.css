@@ -1,0 +1,15 @@
+ header{
+        display: flex;
+        flex-direction: column;
+        p{
+            align-self: left;
+        }
+        h1{
+            align-self: center;
+        }
+    }
+
+    .father {
+        display: flex;
+        flex-direction: column;
+    }
