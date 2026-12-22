@@ -1,13 +1,21 @@
- 
+/*https://www.color-hex.com/color-palette/1045638 SELECCIÓN DE COLORE*/
+
+body{
+    background-color: #111823;
+    color: white;
+} 
+
 main{
     display: flex;
     flex-direction: column;
 }
 
 header{
+    color:#ff4654;
     display: flex;
     flex-direction: column;
-    p{
+    p{  
+        color: #ba3a46;
         align-self: left;
     }
     h1{
@@ -21,6 +29,10 @@ header{
 }
 
 #PairOne{
+    border: #ba3a46 solid 0.3px;
+    border-radius: 10px;
     display: flex;
     flex-direction: row;
+    gap:30px;
+    padding: 20px;
 }
